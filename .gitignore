@@ -1,0 +1,12 @@
+# 忽略所有二进制文件和媒体文件
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.zip
+*.exe
+*.tar.gz
+*.tgz
+*.iso
+*.img
+*.dmg
