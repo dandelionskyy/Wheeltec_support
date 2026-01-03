@@ -4,7 +4,7 @@
 *.mov
 *.mkv
 *.zip
-*.exe
+
 *.tar.gz
 *.tgz
 *.iso
