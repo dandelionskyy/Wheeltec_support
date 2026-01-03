@@ -1,0 +1,4 @@
+不同SDK支持的相机预览：
+ros_astra_camera：【Gemini、AstraS、AstraPro、AstraProPlus、Dabai】
+
+orbbec_sdk：【Gemini、AstraPro、AstraProPlus、Dabai（DCW2)】

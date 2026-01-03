@@ -1,0 +1,26 @@
+最新版git获取：https://github.com/orbbec/OrbbecSDK_ROS1
+适配使用环境：Ubuntu18.04，其它环境不保证支持
+
+1.自行安装ROS
+
+2.安装依赖
+sudo apt install libgflags-dev  ros-$ROS_DISTRO-image-geometry ros-$ROS_DISTRO-camera-info-manager\
+ros-$ROS_DISTRO-image-transport ros-$ROS_DISTRO-image-publisher libgoogle-glog-dev libusb-1.0-0-dev libeigen3-dev
+
+3.编译功能包
+创建文件夹：mkdir ~/catkin_wk/src
+把压缩包解压到文件夹~/catkin_wk/src
+赋可执行权限提前避免错误：sudo chmod -R 777 ~/catkin_wk/src/OrbbecSDK_ROS1-master
+编译，在文件夹~/catkin_wk下运行：catkin_make
+等待编译完成
+
+4.创建设备规则
+cd ~/catkin_wk/src/OrbbecSDK_ROS1-master/script
+sudo ./install_udev_rules.sh
+拔插摄像头
+
+5.启动相机
+AstraPro、AstraProPlus相机：roslaunch orbbec_camera astra.launch（如果出现报错可检查color_format是否为MJPG且帧率设置为30fps）
+Dabai相机：roslaunch orbbec_camera dabai.launch
+Gemini相机：roslaunch orbbec_camera gemini.launch
+Dabai DCW2相机：roslaunch orbbec_camera dabai_dcw2.launch

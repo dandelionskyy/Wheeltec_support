@@ -1,0 +1,7 @@
+orbbec_viewer-for-openni2
+已失效https://vcp.developer.orbbec.com.cn:9001/project-2/doc-82/
+已无文档，功能简单，使用过程有问题咨询客服
+
+orbbec_viewer
+已失效https://vcp.developer.orbbec.com.cn:9001/project-2/doc-65/
+最新版https://github.com/orbbec/OrbbecSDK/blob/main/doc/OrbbecViewer/English/OrbbecViewer.md

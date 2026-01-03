@@ -1,0 +1,77 @@
+2022.07.14
+首次发布
+
+2022.07.20
+更新了Gemini相机ROS1功能包
+
+2022.08.19
+更新了Windows上位机和ROS1功能包
+
+2022.11.21
+1.ROS2功能包
+2.linux上位机
+
+2023.03.14
+新增【资料包\3.上位机&驱动\Linux\NiViewer_ReadSN_FW_x86.zip】
+
+2023.05.25
+重新整理资料结构
+新增windwos下的Niviewer
+新增AstraProPlus规格书
+
+2023.06.21
+更新gemini产品规格书
+新增NiViewer播放oni文件说明
+
+2023.07.03
+更新windows上位机NiViewer，及对应readme.txt
+
+2023.07.25
+新增【资料包/6.Orbbec SDK使用【Linux、Windows】】
+ROS2 SDK更新
+
+2023.10.25
+新增相机固件更新说明 仅Gemini与Proplus相机 若有SDK因固件版本较久无法打开相机问题 可通过该资料解决
+
+2024.01.02
+新增Dabai DCW2相机产品规格书
+更新【4.ROS1&ROS2功能包】中ROS SDK，并增加各SDK支持相机的说明文档
+更新【3.上位机&驱动】，调整文件结构，新增OrbbecViewer上位机
+
+2024.05.06
+更新【4.ROS1&ROS2功能包】更新内容：1、更新多种相机启动脚本，与ROS1小车相机功能包同步2、ROS2 Orbbec相机功能包新增Gemini相机启动脚本
+
+2024.07.19
+更新【6.Orbbec SDK使用【Linux、Windows】】更新内容：C++例程新增LDP开关接口
+
+2024.09.05
+源码更新：解决ROS2 orbbec功能包编译中出现的格式报错问题
+
+2024.10.31
+新增【3.上位机&驱动\上位机官方详细使用教程.txt】
+
+2024.11.1
+更新【6.Orbbec SDK使用【Linux、Windows】\奥比相机SDK使用指南V1.1.pdf】更新内容：numpy库的安装指定为1.25.1版本
+
+2024.12.03
+更新【3.上位机&驱动\Linux\readme.txt】、【3.上位机&驱动\Windows\readme.txt】
+修正说明，OrbbecViewer上位机实际不支持AstraPro相机
+
+2025.03.31
+新增【3.上位机&驱动\Windows\安装驱动可以解决SDK与上位机无法启动AstraProPlus的问题.txt】
+新增【6.Orbbec SDK使用【Linux、Windows】\Windows_SDK\安装驱动可以解决SDK与上位机无法启动AstraProPlus的问题.txt】
+
+2025.04.03
+更新【3.上位机&驱动\上位机官方详细使用教程.txt】
+
+2025.04.27
+新增【奥比中光相机售后问题汇总手册_2025.04.27.pdf】
+
+2025.05.16
+更新【奥比中光系列相机资料\奥比中光相机售后问题汇总手册_2025.05.16.pdf】：新增【astraproplus 相机使用 orbbecSDK 无法读取彩色和深度图像】解决方案
+
+2025.05.19
+新增【4.ROS1&ROS2功能包\ROS1功能包\noetic】、【4.ROS1&ROS2功能包\ROS2功能包\humble】
+
+2025.05.28
+更新【4.ROS1&ROS2功能包\ROS2功能包\humble\ros2_astra_camera-master.zip】更新内容：修复X64环境上openni2库编译报错问题

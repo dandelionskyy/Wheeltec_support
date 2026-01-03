@@ -1,0 +1,13 @@
+一、本资料内的SDK暂未支持arm架构
+如果需要arm架构，请访问以下奥比官方网页获取
+注：ROS功能包默认支持arm架构
+
+二、奥比中光相机的arm架构SDK
+python
+https://github.com/orbbec/pyorbbecsdk/tree/main
+
+C++
+https://github.com/orbbec/OrbbecSDK/releases/tag/v1.10.27
+
+过程有问题建议奥比官方论坛留言，也可联系轮趣客服支持
+https://developer.orbbec.com.cn/v/forum
